@@ -1,0 +1,2 @@
+sudo -E NODE_ENV=test npm run db:push
+NODE_ENV=test npm run db:push
